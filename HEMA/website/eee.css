@@ -1,0 +1,21 @@
+ section {
+            background-image: url(wallpaper.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: rgb(243, 241, 238);
+            padding: 2%;
+            text-shadow: 1cap,2cap rgb(22, 34, 23);
+        }
+       #div1{
+    background:linear-gradient(45deg,yellow,orange,skyblue) ;
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: rgb(244, 83, 2);
+            padding: 2%;
+            text-shadow: 1cap,2cap rgb(22, 34, 23);
+            animation:mootion 5s ease-in-out infinite;
+] 
+@keyframes motion:
+
+
+
